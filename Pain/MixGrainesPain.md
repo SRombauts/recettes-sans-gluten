@@ -14,14 +14,14 @@ utilisé dans les notes de préparation ; le lin blond est aussi appelé lin dor
 
 Pourcentages en masse de graines sèches, avant trempage.
 
-| Graines | Proportion | Pour 500 g de mélange | Pour un pain, dose de 70 g |
+| Graines | Proportion | Pour 300 g de mélange | Pour un pain, dose de 70 g |
 | --- | ---: | ---: | ---: |
-| Lin brun (noir) | 25 % | 125 g | 17,5 g |
-| Lin blond (doré) | 25 % | 125 g | 17,5 g |
-| Tournesol décortiqué | 20 % | 100 g | 14 g |
-| Sésame | 15 % | 75 g | 10,5 g |
-| Pavot | 15 % | 75 g | 10,5 g |
-| Total | 100 % | 500 g | 70 g |
+| Lin brun (noir) | 25 % | 75 g | 17,5 g |
+| Lin blond (doré) | 25 % | 75 g | 17,5 g |
+| Tournesol décortiqué | 20 % | 60 g | 14 g |
+| Sésame | 15 % | 45 g | 10,5 g |
+| Pavot | 15 % | 45 g | 10,5 g |
+| Total | 100 % | 300 g | 70 g |
 
 ## Préparation et utilisation
 
