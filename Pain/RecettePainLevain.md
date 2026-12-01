@@ -115,3 +115,32 @@ l'horaire de la fournée suivante.
 
 Ce planning décrit la pratique actuelle ; sa durée reste à évaluer selon
 la vigueur du levain, la température et le résultat après cuisson.
+
+### Variante : fermentation nocturne au réfrigérateur
+
+Pour pouvoir enfourner moins d'une heure après le réveil, remplacer les
+étapes 7 et 8 de la préparation par le planning suivant :
+
+* Le soir, laisser démarrer la fermentation du pâton façonné pendant environ
+  1 h 30 à 28 à 30 °C. Viser un gonflement de 20 à 30 % avant la mise au froid
+  (repère indicatif, difficile à mesurer dans le banneton).
+* Couvrir le banneton et le placer au réfrigérateur vers 4 °C pour 9 à 10 h.
+  La fermentation se poursuit notamment pendant le refroidissement du pâton.
+* Au réveil, lancer immédiatement le préchauffage du four et de la cocotte
+  à 240 °C. Si le pâton paraît insuffisamment développé, prévoir une relance
+  de 30 à 40 minutes vers 30 °C dans une enceinte distincte du four, en
+  parallèle du préchauffage.
+* Si le pâton est déjà suffisamment développé, le conserver au froid jusqu'à
+  l'enfournement. Transférer sans refaçonner et cuire selon la procédure habituelle.
+
+Essai du 1er décembre 2026 : résultat satisfaisant, avec une mie assez
+homogène, sans grosses poches de gaz ni affaissement apparent, mais encore
+un peu dense, notamment à la base. Une légère sous-fermentation est possible,
+sans être démontrée par la mie seule.
+
+Au prochain essai, tester la relance matinale à 30 °C pendant 30 à 40 minutes
+sans modifier les ingrédients ni la fermentation initiale du soir. Cette
+relance reste à valider ; le cœur du pâton se réchauffe lentement. Viser à
+titre indicatif un gonflement total d'environ 50 %, sans chercher à dépasser
+60 %. Noter les durées, les températures, le gonflement et le résultat après
+cuisson pour ajuster le planning.
