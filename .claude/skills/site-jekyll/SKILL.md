@@ -19,7 +19,7 @@ Pour une fiche, utiliser le titre exact de l'index de section comme `parent`
 
 ```yaml
 ---
-title: Crêpes sans gluten
+title: Gaufres sans gluten
 parent: Pâtisserie
 nav_order: 15
 ---

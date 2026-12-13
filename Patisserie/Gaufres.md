@@ -1,7 +1,7 @@
 ---
 title: Gaufres sans gluten
 parent: Pâtisserie
-nav_order: 17
+nav_order: 15
 ---
 
 # Gaufres sans gluten
@@ -106,7 +106,7 @@ souvenir des deux bouts du spectre :
 
 * Remplacer les 50 g de sucre par du **sucre complet** (rapadura, muscovado,
   non raffiné) : teinte caramel via réaction de Maillard, comme sur les
-  [crêpes](Crepes.md). Ou descendre à ~35 g si on cherche plus discret.
+  [crêpes](../Crepes/Crepes.md). Ou descendre à ~35 g si on cherche plus discret.
 * Vanille, zestes d'agrume ou fleur d'oranger renforcent la perception de
   sucrosité sans ajouter de sucre.
 

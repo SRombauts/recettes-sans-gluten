@@ -1,7 +1,7 @@
 ---
 title: Crêpes sans gluten
-parent: Pâtisserie
-nav_order: 15
+parent: Crêpes
+nav_order: 1
 ---
 
 # Crêpes sans gluten
@@ -9,7 +9,7 @@ nav_order: 15
 *Variante au levain : [Crêpes au levain sans gluten](CrepesLevain.md), pour
 écouler un levain en excès.*
 
-Pâte fine et souple au [mélange de farines pâtisserie](MixFarinesPatisserie.md),
+Pâte fine et souple au [mélange de farines pâtisserie](../Patisserie/MixFarinesPatisserie.md),
 laitée et légèrement enrichie en beurre et huile d'olive. Le repos au froid
 assouplit la pâte et facilite l'étalement à la poêle.
 
@@ -28,7 +28,7 @@ sur un appareil à 6 emplacements (Crêp'Party). Pour 12 personnes, prévoir
 * 6 œufs
 * 20 g d'huile d'olive
 * 20 g de beurre fondu
-* 500 g de [mélange de farines pâtisserie](MixFarinesPatisserie.md)
+* 500 g de [mélange de farines pâtisserie](../Patisserie/MixFarinesPatisserie.md)
 * 2 g de sel
 
 ## Préparation

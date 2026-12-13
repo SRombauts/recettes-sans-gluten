@@ -1,7 +1,7 @@
 ---
 title: Muffins aux pépites de chocolat
 parent: Pâtisserie
-nav_order: 18
+nav_order: 16
 ---
 
 # Muffins aux pépites de chocolat sans gluten

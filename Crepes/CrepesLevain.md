@@ -1,7 +1,7 @@
 ---
 title: Crêpes au levain sans gluten
-parent: Pâtisserie
-nav_order: 16
+parent: Crêpes
+nav_order: 2
 ---
 
 # Crêpes au levain sans gluten
@@ -22,7 +22,7 @@ qui relève le goût.
 * 6 œufs
 * 400 g de [levain](../Levain/RecetteLevain.md) (chef affaibli, au pic ou en
   excès : la vigueur importe peu)
-* 300 g de [mélange de farines pâtisserie](MixFarinesPatisserie.md)
+* 300 g de [mélange de farines pâtisserie](../Patisserie/MixFarinesPatisserie.md)
 * 2 g de sel
 * 20 g d'huile d'olive
 * 20 g de beurre fondu
@@ -124,5 +124,3 @@ Côté pratique :
   légumes.
 * **Sans lactose / végétal** : remplacer le lait par une boisson végétale (soja
   pour garder des protéines) et le beurre par de l'huile.
-</content>
-</invoke>

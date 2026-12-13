@@ -27,6 +27,7 @@ Le déploiement est automatique via GitHub Actions à chaque push sur `main`
 - [Pain](Pain/) — pains au levain et à la levure, mix de farines et de graines.
 - [Levain](Levain/) — entretien et rafraîchi du levain chef.
 - [Pâtisserie](Patisserie/) — brownies, gâteaux, variantes protéinées.
+- [Crêpes](Crepes/) — crêpes classiques et au levain, salées ou sucrées.
 - [Cuisine](Cuisine/) — plats salés et biscuits apéritifs au levain.
 - [Confiserie](Confiserie/) — pâtes de fruits et autres confiseries maison.
 - [Pâtes à tartiner](PateATartiner/) — pâtes à tartiner chocolat-noisette ou chocolat-amande.

@@ -34,8 +34,10 @@ automatiquement à chaque changement d'ingrédients.
   de farines et de graines pour pain.
 - [Levain]({{ '/Levain/' | relative_url }}) — entretien et rafraîchi du levain
   chef, mix de farines associé.
-- [Pâtisserie]({{ '/Patisserie/' | relative_url }}) — brownies, gâteaux, crêpes,
+- [Pâtisserie]({{ '/Patisserie/' | relative_url }}) — brownies, gâteaux,
   variantes protéinées et mix de farines pour pâtisserie.
+- [Crêpes]({{ '/Crepes/' | relative_url }}) — crêpes classiques et au levain,
+  salées ou sucrées.
 - [Cuisine]({{ '/Cuisine/' | relative_url }}) — plats salés et biscuits
   apéritifs au levain.
 - [Confiserie]({{ '/Confiserie/' | relative_url }}) — pâtes de fruits et

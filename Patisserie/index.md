@@ -46,10 +46,6 @@ ajouté.
   gluten du clafoutis traditionnel, ~ 4,2 g de protéines / 100 g.
 - [Clafoutis aux cerises sans beurre](ClafoutisCerisesSansBeurre.md) — purée
   d'amande + moitié skyr, ~ 5,8 g de protéines / 100 g, AGS ÷ ~ 3.
-- [Crêpes sans gluten](Crepes.md) — pâte au lait et au mélange
-  farines pâtisserie, reposée au froid, ~ 5,7 g de protéines / 100 g.
-- [Crêpes au levain sans gluten](CrepesLevain.md) — variante qui écoule un
-  levain en excès à la place d'une partie de la farine, ~ 5,5 g de protéines / 100 g.
 - [Gaufres sans gluten](Gaufres.md) — base traditionnelle, pâte levée
   aux blancs en neige, croustillantes à l'extérieur, ~ 5,3 g de protéines / 100 g.
 - [Muffins aux pépites de chocolat](MuffinsPepitesChocolat.md) : recette Marmiton
