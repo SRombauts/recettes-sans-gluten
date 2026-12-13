@@ -18,7 +18,11 @@ salées (complètes, jambon-fromage) en plat, puis crêpes sucrées en dessert,
 la sucrosité venant des garnitures. Une petite dose de sucre complet, assez
 faible pour rester neutre, reste possible en option (voir [Notes](#notes)).
 
-## Ingrédients
+## Ingrédients (6 à 8 personnes)
+
+Quantités prévues pour un repas complet de mini-crêpes salées et sucrées
+sur un appareil à 6 emplacements (Crêp'Party). Pour 12 personnes, prévoir
+1,75 à 2 fois ces quantités, selon les appétits.
 
 * 1 L de lait demi-écrémé
 * 6 œufs
